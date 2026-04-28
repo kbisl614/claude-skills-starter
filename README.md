@@ -4,11 +4,12 @@ A set of general-purpose skills for Claude Code covering session continuity, dai
 
 ## Installation
 
-Copy the `skills/` folder into your `~/.claude/` directory:
+Copy the `skills/` and `agents/` folders into your `~/.claude/` directory:
 
 ```bash
 git clone https://github.com/kbisl614/claude-skills-starter.git
 cp -r claude-skills-starter/skills/* ~/.claude/skills/
+cp -r claude-skills-starter/agents/* ~/.claude/agents/
 ```
 
 Claude Code picks them up immediately — no restart needed.
