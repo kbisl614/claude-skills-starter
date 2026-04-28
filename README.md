@@ -24,6 +24,11 @@ Claude Code picks them up immediately — no restart needed.
 | resume | `/resume` | Reads the last handoff and surfaces a ready-to-go status at the start of a new session |
 | focus | `/focus` | Shows today's priorities from `~/.claude/FOCUS.md`. `/focus <items>` to update. |
 
+### Research
+| Skill | Command | What It Does |
+|---|---|---|
+| yt-transcript | `/yt-transcript` | Pull YouTube transcripts into `~/obsidian-vault/inbox/` — single video, full channel, playlist, or batch file. Optional AI summary. |
+
 ### Dev
 | Skill | Command | What It Does |
 |---|---|---|
